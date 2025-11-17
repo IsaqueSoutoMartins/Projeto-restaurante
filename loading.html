@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carregando...</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            height: 100vh;
+            background-color: black;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            font-family: "Roboto", sans-serif;
+        }
+
+        .loader{
+            width: 80px;
+            height: 80px;
+            border: 8px solid #333;
+            border-top: 8px solid #0084FF;
+            border-radius: 50%;
+            animation: girar 1s linear infinite;
+        }
+
+        @keyframes girar {
+            to{
+                transform: rotate(360deg);
+            }
+        }
+
+        .texto{
+            margin-top: 20px;
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="loader"></div>
+    <p class="texto">Carregando...</p>
+
+    <script>
+        // Após 3 segundos, redireciona para outra página
+        setTimeout(function(){
+            window.location.href = "cardapio.html"; 
+            // coloque aqui o nome da página para onde quer ir
+        }, 3000);
+    </script>
+
+</body>
+</html>

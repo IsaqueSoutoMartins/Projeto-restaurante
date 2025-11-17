@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            height: 100vh;
+            box-sizing: border-box;
+            background-color: black;
+            color: white;
+        }
+
+        .destaque-titulo {
+            color: #0084FF;
+        }
+
+        /* APRESENTAÇÃO */
+        .apresentacao {
+            margin: 10% 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .apresentacao__conteudo {
+            width: 610px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .apresentacao__conteudo__titulo {
+            font-size: 50px;
+            font-family: "Roboto", sans-serif;
+        }
+
+        .apresentacao__conteudo__texto {
+            font-size: 20px;
+            font-family: "Noto Sans", sans-serif;
+        }
+
+        .apresentacao_links {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .apresentacao__link__link {
+            background-color: #ffffff;
+            width: 120px;
+            text-align: center;
+            border-radius: 16px;
+            font-size: 18px;
+            padding: 21.5px 0;
+            text-decoration: none;
+            color: black;
+            font-weight: 600;
+            font-family: "Roboto", sans-serif;
+            transition: 0.3s;
+        }
+
+        .apresentacao__link__link:hover {
+            background-color: #0084FF;
+            color: white;
+            transform: scale(1.07);
+        }
+
+        /* CARDÁPIO */
+        .cardapio {
+            padding: 80px 5%;
+        }
+
+        .cardapio__titulo {
+            text-align: center;
+            font-size: 45px;
+            font-family: "Roboto", sans-serif;
+            margin-bottom: 50px;
+        }
+
+        .cardapio__container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .cardapio__item {
+            background-color: #111;
+            border-radius: 16px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 0 12px rgba(0, 132, 255, 0.3);
+            transition: 0.3s;
+        }
+
+        .cardapio__item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0, 132, 255, 0.5);
+        }
+
+        .cardapio__item__img {
+            width: 200px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        .cardapio__item__nome {
+            font-size: 22px;
+            font-family: "Roboto", sans-serif;
+            margin-bottom: 10px;
+        }
+
+        .cardapio__item__desc {
+            font-size: 16px;
+            font-family: "Noto Sans", sans-serif;
+            color: #cccccc;
+            margin-bottom: 15px;
+        }
+
+        .cardapio__item__preco {
+            font-size: 20px;
+            font-weight: 700;
+            color: #0084FF;
+            font-family: "Roboto", sans-serif;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- APRESENTAÇÃO -->
+    <section class="apresentacao">
+        <div class="apresentacao__conteudo">
+            <h1 class="apresentacao__conteudo__titulo">
+                Bem-vindo ao <span class="destaque-titulo">Nosso Restaurante</span>
+            </h1>
+
+            <p class="apresentacao__conteudo__texto">
+                Os melhores sabores da cidade em um só lugar. Confira nosso cardápio e faça seu pedido!
+            </p>
+
+            <div class="apresentacao_links">
+                <a href="#cardapio" class="apresentacao__link__link">Cardápio</a>
+                <a href="#pedido" class="apresentacao__link__link">Peça Agora</a>
+            </div>
+        </div>
+
+        <img class="apresentacao__imagem" src="https://via.placeholder.com/350" alt="Restaurante" style="border-radius: 20px; box-shadow: 0 0 20px rgba(0,132,255,0.5);">
+    </section>
+
+
+
+    <!-- ⭐️ CARDÁPIO COMPLETO -->
+    <section id="cardapio" class="cardapio">
+
+        <h1 class="cardapio__titulo">Nosso <span class="destaque-titulo">Cardápio</span></h1>
+
+        <div class="cardapio__container">
+
+            <!-- ITEM 1 -->
+            <div class="cardapio__item">
+                <img src="https://via.placeholder.com/200" alt="Hambúrguer" class="cardapio__item__img">
+                <h3 class="cardapio__item__nome">Hambúrguer Artesanal</h3>
+                <p class="cardapio__item__desc">Carne 180g, pão brioche, cheddar e salada fresca.</p>
+                <span class="cardapio__item__preco">R$ 28,90</span>
+            </div>
+
+            <!-- ITEM 2 -->
+            <div class="cardapio__item">
+                <img src="https://via.placeholder.com/200" alt="Pizza" class="cardapio__item__img">
+                <h3 class="cardapio__item__nome">Pizza de Calabresa</h3>
+                <p class="cardapio__item__desc">Queijo mussarela, calabresa e molho especial.</p>
+                <span class="cardapio__item__preco">R$ 39,90</span>
+            </div>
+
+            <!-- ITEM 3 -->
+            <div class="cardapio__item">
+                <img src="https://via.placeholder.com/200" alt="Batata" class="cardapio__item__img">
+                <h3 class="cardapio__item__nome">Batata Especial</h3>
+                <p class="cardapio__item__desc">Batata com cheddar derretido e bacon crocante.</p>
+                <span class="cardapio__item__preco">R$ 18,90</span>
+            </div>
+
+            <!-- ITEM 4 -->
+            <div class="cardapio__item">
+                <img src="https://via.placeholder.com/200" alt="Refrigerante" class="cardapio__item__img">
+                <h3 class="cardapio__item__nome">Refrigerante Lata</h3>
+                <p class="cardapio__item__desc">Coca-Cola, Fanta, Sprite ou Guaraná.</p>
+                <span class="cardapio__item__preco">R$ 6,00</span>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- ⭐ PEÇA AGORA -->
+    <section id="pedido" style="padding: 50px;">
+        <h2 style="font-family: Roboto; font-size: 40px;">Peça Agora</h2>
+        <p style="font-family: Noto Sans; font-size: 20px;">Aqui futuramente ficará seu sistema de pedidos.</p>
+    </section>
+
+</body>
+</html>
